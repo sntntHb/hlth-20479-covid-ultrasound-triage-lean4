@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20479: Bedside Ultrasound Triage and Biosafety Governance in the COVID-19 Pandemic Era"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20479-covid-ultrasound-triage-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - lean4
+  - formal-verification
+  - pocus
+  - covid-19
+  - infection-control
+  - hlth-20479

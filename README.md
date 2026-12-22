@@ -1,0 +1,11 @@
+# HLTH-20479: Pure Lean 4 Formal Resolution of HLTH-20479: Bedside Ultrasound Triage and Biosafety Governance in the COVID-19 Pandemic Era
+
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20479-covid-ultrasound-triage-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20479-covid-ultrasound-triage-lean4/actions/workflows/verify-lean4.yml)
+
+Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20479** (Fabio Piscaglia, Federico Stefanini, Vito Cantisani, Paul S. Sidhu, et al., *"Benefits, Open questions and Challenges of the use of Ultrasound in the COVID-19 pandemic era. The views of a panel of worldwide international experts"*, *Ultraschall in der Medizin (European Journal of Ultrasound)*, 2020, `doi:10.1055/a-1149-9872`).
+
+## Verification
+```bash
+lean -o CovidUltrasoundTriageResolution.olean CovidUltrasoundTriageResolution.lean
+python3 verify_all.py
+```

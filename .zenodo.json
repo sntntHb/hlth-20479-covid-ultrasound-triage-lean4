@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20479: Bedside Ultrasound Triage and Biosafety Governance in the COVID-19 Pandemic Era",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20479: Ultrasound in the COVID-19 Pandemic Era (Piscaglia et al., Ultraschall Med. 2020)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "pocus",
+    "covid-19",
+    "infection-control",
+    "hlth-20479"
+  ]
+}
