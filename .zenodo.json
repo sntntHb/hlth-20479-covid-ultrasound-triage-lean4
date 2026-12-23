@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20479: Bedside Ultrasound Triage and Biosafety Governance in the COVID-19 Pandemic Era",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20479: Ultrasound in the COVID-19 Pandemic Era (Piscaglia et al., Ultraschall Med. 2020)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20479: Bedside Ultrasound Triage and Biosafety Governance in the COVID-19 Pandemic Era",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20479</strong> (Fabio Piscaglia, Federico Stefanini, Vito Cantisani, Paul S. Sidhu, et al., <em>Benefits, Open questions and Challenges of the use of Ultrasound in the COVID-19 pandemic era. The views of a panel of worldwide international experts</em>, <em>Ultraschall in der Medizin (European Journal of Ultrasound)</em>, 2020, DOI: 10.1055/a-1149-9872), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Bedside Ultrasound Triage and Biosafety Governance in the COVID-19 Pandemic Era</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>bedside_pocus_nosocomial_exposure_reduction</code> shows that for baseline burden <code>M &gt; 0</code> and efficacy <code>e &gt; 0</code>, raising coverage from <code>c0</code> to <code>c1</code> (<code>c0 &lt; c1</code>) cuts residual burden <code>M(1 − e·c0)</code> by exactly <code>M·e·(c1 − c0) &gt; 0</code>; (2) <code>portable_ultrasound_triage_cost_reach</code> (portable ultrasound triage cost reach) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (3) <code>pandemic_biosafety_pocus_protocol_threshold</code> characterizes the net-benefit threshold <code>0 &lt; q·L − cU ↔ cU &lt; q·L</code>; (4) <code>hospital_pandemic_triage_ward_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · q0 i) &lt; finSum (fun i =&gt; N i · q1 i)</code>). A concrete exact-rational witness <code>covid_ultrasound_triage_witness</code> over <code>RatQ</code> verifies <code>B = 12000, p0 = 300, p1 = 60</code> satisfying <code>B / p1 − B / p0 = 160 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>CovidUltrasoundTriageResolution.lean</code> (1,168 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20479-covid-ultrasound-triage-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "covid-19",
     "infection-control",
     "hlth-20479"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1055/a-1149-9872",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
